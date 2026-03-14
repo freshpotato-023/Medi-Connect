@@ -1,1 +1,1 @@
-# Medi-Connect
+"admin@mediconnect.com" / "admin123"
